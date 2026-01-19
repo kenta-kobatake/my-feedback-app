@@ -1,6 +1,6 @@
 export type CategoryType = "income" | "expense";
 
-export interface Category {
+export interface CategoryEntity {
   id: string;
   user_id: string;
   name: string;
